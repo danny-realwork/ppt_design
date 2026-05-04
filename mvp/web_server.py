@@ -619,7 +619,7 @@ async def process_ppt(job_id: str, job: dict) -> str:
         job["message"] = "PPTX 생성 중..."
         job["steps"][3]["status"] = "in_progress"
         
-        builder = SlideBuilder(tokens)
+        builder = SlideBuilder(tokens, logo_path=logo_path)
         builder.build(source_slides, classification, str(output_path))
         
         job["steps"][3]["status"] = "completed"

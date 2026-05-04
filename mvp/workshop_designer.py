@@ -86,7 +86,7 @@ def main(input: str, logo: str, output: str) -> None:
         
         # Phase 4: 슬라이드 빌드
         click.echo(f"\n[4/4] PPTX 생성 중... {output}")
-        builder = SlideBuilder(tokens)
+        builder = SlideBuilder(tokens, logo_path=logo)
         builder.build(source_slides, classification, output)
         
         click.echo("\n" + "=" * 60)

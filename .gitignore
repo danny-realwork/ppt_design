@@ -1,0 +1,72 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+*.tsbuildinfo
+
+# --- Env / secrets ---
+.env
+.env.local
+.env.*.local
+.env.production
+*.pem
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Logs / temp ---
+*.log
+*.tmp
+/tmp/
+.cache/
+
+# --- Project-specific ---
+# CLAUDE.md 규정: 고객사 로고·CI 가이드 커밋 금지
+brand_presets/*
+!brand_presets/.gitkeep
+!brand_presets/_template/
+
+# 샘플 PPT·로고는 generate_samples.py로 재생성 가능
+mvp/samples/*.pptx
+mvp/samples/*.png
+mvp/samples/*.jpg
+mvp/samples/*.jpeg
+mvp/samples/*.gif
+
+# 업로드·출력 작업물
+inputs/
+outputs/
+jobs/
+
+# Supabase 로컬
+supabase/.branches/
+supabase/.temp/
+
+# 빌드 산출물
+*.pptx-out

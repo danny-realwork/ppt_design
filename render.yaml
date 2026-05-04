@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: workshop-designer-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    region: singapore
+    branch: main
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: PORT
+        value: 8000
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: MAX_REQUESTS_PER_USER_DAY
+        value: "20"
+      - key: MAX_SLIDES_PER_PPT
+        value: "200"

@@ -99,9 +99,9 @@ curl https://workshop-designer-backend.onrender.com/api/health
 ### 4-1. 프로젝트 임포트
 
 1. https://vercel.com/new → GitHub 리포 선택
-2. **Root Directory**: `./` (모노레포 루트, `vercel.json`이 빌드 명령 지정)
+2. **Root Directory**: `web` (← **반드시 `web`으로 지정**, 그렇지 않으면 빌드가 `next` 패키지를 못 찾음)
 3. **Framework Preset**: Next.js (자동 감지)
-4. **Build Command**: `cd web && npm install && npm run build` (vercel.json에서 자동)
+4. **Build / Install Commands**: 기본값 그대로 (`npm install`, `npm run build`)
 
 ### 4-2. 환경변수 등록
 
